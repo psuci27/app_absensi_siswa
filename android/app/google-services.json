@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449166217868",
+    "project_id": "absensi-smkn1talaud",
+    "storage_bucket": "absensi-smkn1talaud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449166217868:android:2defb6ab63a83e9d2821a9",
+        "android_client_info": {
+          "package_name": "com.example.utsklp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtpTX8PBlyS5ekrembXA3yNC49K-H2Rm0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
